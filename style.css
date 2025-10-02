@@ -1,0 +1,198 @@
+/* PHONG CÁCH CHUNG: Thô Mộc và Cổ Xưa */
+body {
+    font-family: serif; /* Phông chữ cổ điển */
+    background-color: #5d4a3e; /* Nền đất/bùn tối */
+    color: #f7f3e8; /* Màu chữ như phấn/vôi */
+    margin: 0;
+    padding: 30px 10px;
+}
+
+/* HEADER: Giống như một phiến đá lớn */
+.ancient-container {
+    max-width: 900px;
+    margin: auto;
+    background: #735c4c; /* Màu đá nhạt hơn */
+    border: 5px solid #4a3a30; /* Đường viền đá tối */
+    padding: 20px;
+    box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.4); /* Bóng tối thô */
+    border-radius: 5px;
+}
+
+.header-stone {
+    text-align: center;
+    padding: 10px 0 20px;
+    border-bottom: 3px dashed #4a3a30; /* Đường cắt đá */
+    margin-bottom: 20px;
+}
+
+.header-stone h1 {
+    font-size: 1.8em;
+    color: #f7f3e8;
+    text-shadow: 2px 2px #4a3a30; /* Khắc nổi trên đá */
+}
+
+/* KHỐI NỘI DUNG (Các phiến đá) */
+.stone-tablet {
+    background-color: #8c7264; /* Phiến đá nhạt hơn */
+    padding: 15px;
+    margin-bottom: 25px;
+    border: 2px solid #5d4a3e;
+    border-radius: 3px;
+}
+
+.stone-tablet h2 {
+    color: #f7f3e8;
+    font-size: 1.4em;
+    border-bottom: 2px solid #5d4a3e;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* TỪ VỰNG */
+.word-item {
+    display: flex;
+    flex-wrap: wrap; /* Cho phép xuống dòng trên màn hình nhỏ */
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px dotted #a89486; /* Đường phân cách đất */
+}
+
+.word-content {
+    flex-grow: 1;
+    display: flex;
+    gap: 20px;
+    font-size: 0.9em;
+    margin-right: 10px; /* Khoảng cách với nút */
+}
+
+.word-text {
+    font-weight: bold;
+    color: #f7f3e8;
+    min-width: 100px;
+}
+
+.word-pronunciation {
+    color: #c4b9b0; /* Màu hơi mờ */
+    font-style: italic;
+    min-width: 150px;
+}
+
+.word-meaning {
+    color: #d1c8c0;
+}
+
+/* CÂU */
+.sentence-block {
+    background-color: #735c4c; /* Đá tối hơn cho khối câu */
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #5d4a3e;
+}
+
+.sentence-title {
+    color: #f7f3e8;
+    margin: 0 0 10px 0;
+    font-size: 1.1em;
+}
+
+.english-text {
+    font-weight: bold;
+    color: #f7f3e8;
+    line-height: 1.5;
+    margin-bottom: 5px;
+}
+
+.vietnamese-text {
+    font-style: italic;
+    color: #d1c8c0;
+    font-size: 0.9em;
+    margin-bottom: 15px;
+}
+
+/* NÚT (Giống như nút bằng da/gỗ) */
+.ancient-button {
+    padding: 8px 12px;
+    border: 2px solid #4a3a30; /* Viền gỗ tối */
+    background-color: #a89486; /* Màu đất/da */
+    color: #4a3a30;
+    cursor: pointer;
+    font-family: monospace; /* Phông chữ đơn giản */
+    font-weight: bold;
+    margin-left: 10px;
+    border-radius: 0; /* Không bo góc */
+    box-shadow: 2px 2px 0px #4a3a30;
+    transition: all 0.1s;
+    white-space: nowrap; /* Giữ nút không bị tách từ */
+}
+
+.ancient-button:hover {
+    background-color: #c4b9b0;
+}
+
+.ancient-button:active {
+    box-shadow: 0 0 0px;
+    transform: translate(2px, 2px); /* Hiệu ứng nhấn */
+}
+
+.ancient-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}
+
+.record-btn {
+    background-color: #9d3939; /* Đỏ đất sét */
+    color: #f7f3e8;
+}
+
+.record-btn:hover {
+    background-color: #832e2e;
+}
+
+.recording-active {
+    background-color: #e65252;
+    box-shadow: 2px 2px 5px #e65252;
+}
+
+/* LOG TRANSCRIPTION */
+.transcribe-log {
+    font-size: 0.8em;
+    color: #c4b9b0;
+    font-style: italic;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+/* KHỐI PHÂN CÁCH (Gỗ) */
+.separator-wood {
+    height: 10px;
+    background-color: #4a3a30;
+    margin: 20px 0;
+    border-radius: 2px;
+}
+
+/* Điều chỉnh responsive cho màn hình nhỏ */
+@media (max-width: 600px) {
+    .word-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .word-content {
+        flex-direction: column;
+        gap: 5px;
+        margin-bottom: 10px;
+    }
+    .actions {
+        width: 100%;
+        display: flex;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+    .ancient-button {
+        margin-left: 0;
+        margin-right: 10px;
+        margin-bottom: 5px;
+    }
+}

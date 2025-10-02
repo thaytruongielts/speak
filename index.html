@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện Phát Âm Cổ Xưa - Speaking Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="ancient-container">
+    <header class="header-stone">
+        <h1>BẢN GHI KHẮC LỜI NÓI (SPEAKING PRACTICE)</h1>
+        <p>Nền tảng tri thức: Âm thanh lưu truyền qua thời gian.</p>
+    </header>
+
+    <div class="stone-tablet">
+        <h2>I. KHẮC TỪ VỰNG TRÊN ĐÁ</h2>
+        <div class="word-list" id="wordList">
+            
+            <div class="word-item" data-id="word-computer">
+                <div class="word-content">
+                    <span class="word-text">Com-pu-ter</span> 
+                    <span class="word-pronunciation">/kəmˈpjuːtər/</span>
+                    <span class="word-meaning">(n) máy tính</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-computer')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-computer')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-computer">Chưa ghi âm...</p>
+                </div>
+            </div>
+
+            <div class="word-item" data-id="word-government">
+                <div class="word-content">
+                    <span class="word-text">Go-ver-ment</span> 
+                    <span class="word-pronunciation">/ˈɡʌvərnmənt/</span>
+                    <span class="word-meaning">(n) chính phủ</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-government')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-government')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-government">Chưa ghi âm...</p>
+                </div>
+            </div>
+
+            <div class="word-item" data-id="word-economic">
+                <div class="word-content">
+                    <span class="word-text">E-co-no-mic</span> 
+                    <span class="word-pronunciation">/ˌiːkəˈnɒmɪk/</span>
+                    <span class="word-meaning">(adj) thuộc kinh tế</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-economic')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-economic')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-economic">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-economy">
+                <div class="word-content">
+                    <span class="word-text">E-co-no-my</span> 
+                    <span class="word-pronunciation">/ɪˈkɒnəmi/</span>
+                    <span class="word-meaning">(n) nền kinh tế</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-economy')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-economy')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-economy">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-business">
+                <div class="word-content">
+                    <span class="word-text">Bu-si-ness</span> 
+                    <span class="word-pronunciation">/ˈbɪznəs/</span>
+                    <span class="word-meaning">(n) việc kinh doanh</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-business')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-business')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-business">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-travel">
+                <div class="word-content">
+                    <span class="word-text">Tra-vel</span> 
+                    <span class="word-pronunciation">/ˈtrævəl/</span>
+                    <span class="word-meaning">(v) đi du lịch</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-travel')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-travel')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-travel">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-environment">
+                <div class="word-content">
+                    <span class="word-text">En-vi-ron-ment</span> 
+                    <span class="word-pronunciation">/ɪnˌvaɪrənmənt/</span>
+                    <span class="word-meaning">(n) môi trường</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-environment')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-environment')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-environment">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-dictionary">
+                <div class="word-content">
+                    <span class="word-text">Dic-tion-a-ry</span> 
+                    <span class="word-pronunciation">/ˈdɪkʃəneri/</span>
+                    <span class="word-meaning">(n) từ điển</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-dictionary')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-dictionary')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-dictionary">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-television">
+                <div class="word-content">
+                    <span class="word-text">Te-le-vi-sion</span> 
+                    <span class="word-pronunciation">/ˈtelɪvɪʒən/</span>
+                    <span class="word-meaning">(n) ti-vi</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-television')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-television')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-television">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-compliment">
+                <div class="word-content">
+                    <span class="word-text">Com-pli-ment</span> 
+                    <span class="word-pronunciation">/ˈkɒmplɪmənt/</span>
+                    <span class="word-meaning">(n) lời khen</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-compliment')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-compliment')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-compliment">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-intelligent">
+                <div class="word-content">
+                    <span class="word-text">In-te-lli-gent</span> 
+                    <span class="word-pronunciation">/ɪnˈtelɪdʒənt/</span>
+                    <span class="word-meaning">(adj) thông minh</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-intelligent')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-intelligent')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-intelligent">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-behavior">
+                <div class="word-content">
+                    <span class="word-text">Be-ha-vior</span> 
+                    <span class="word-pronunciation">/bɪˈheɪvjər/</span>
+                    <span class="word-meaning">(n) hành vi</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-behavior')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-behavior')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-behavior">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-violence">
+                <div class="word-content">
+                    <span class="word-text">Vi-o-lence</span> 
+                    <span class="word-pronunciation">/ˈvaɪələns/</span>
+                    <span class="word-meaning">(n) sự bạo lực</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-violence')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-violence')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-violence">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-trouble">
+                <div class="word-content">
+                    <span class="word-text">Trou-ble</span> 
+                    <span class="word-pronunciation">/ˈtrʌbəl/</span>
+                    <span class="word-meaning">(n) vấn đề, rắc rối</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-trouble')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-trouble')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-trouble">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-conversation">
+                <div class="word-content">
+                    <span class="word-text">Con-ver-sa-tion</span> 
+                    <span class="word-pronunciation">/ˌkɒnvəˈseɪʃən/</span>
+                    <span class="word-meaning">(n) cuộc hội thoại</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-conversation')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-conversation')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-conversation">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-interesting">
+                <div class="word-content">
+                    <span class="word-text">In-ter-es-ting</span> 
+                    <span class="word-pronunciation">/ˈɪntrəstɪŋ/</span>
+                    <span class="word-meaning">(adj) thú vị</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-interesting')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-interesting')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-interesting">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-hotel">
+                <div class="word-content">
+                    <span class="word-text">Ho-tel</span> 
+                    <span class="word-pronunciation">/həʊˈtel/</span>
+                    <span class="word-meaning">(n) khách sạn</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-hotel')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-hotel')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-hotel">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-restaurant">
+                <div class="word-content">
+                    <span class="word-text">Res-tau-rant</span> 
+                    <span class="word-pronunciation">/ˈrestrɒnt/</span>
+                    <span class="word-meaning">(n) nhà hàng</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-restaurant')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-restaurant')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-restaurant">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-important">
+                <div class="word-content">
+                    <span class="word-text">Im-por-tant</span> 
+                    <span class="word-pronunciation">/ɪmˈpɔːtənt/</span>
+                    <span class="word-meaning">(adj) quan trọng</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-important')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-important')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-important">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-demand">
+                <div class="word-content">
+                    <span class="word-text">De-mand</span> 
+                    <span class="word-pronunciation">/dɪˈmɑːnd/</span>
+                    <span class="word-meaning">(n) sự yêu cầu</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-demand')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-demand')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-demand">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-social">
+                <div class="word-content">
+                    <span class="word-text">So-cial</span> 
+                    <span class="word-pronunciation">/ˈsəʊʃəl/</span>
+                    <span class="word-meaning">(adj) thuộc về xã hội</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-social')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-social')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-social">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-financial">
+                <div class="word-content">
+                    <span class="word-text">Fi-nan-cial</span> 
+                    <span class="word-pronunciation">/faɪˈnænʃəl/</span>
+                    <span class="word-meaning">(adj) thuộc về tài chính</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-financial')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-financial')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-financial">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-musician">
+                <div class="word-content">
+                    <span class="word-text">Mu-si-cian</span> 
+                    <span class="word-pronunciation">/mjuːˈzɪʃən/</span>
+                    <span class="word-meaning">(n) nhạc sĩ</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-musician')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-musician')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-musician">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-bakery">
+                <div class="word-content">
+                    <span class="word-text">Ba-ke-ry</span> 
+                    <span class="word-pronunciation">/ˈbeɪkəri/</span>
+                    <span class="word-meaning">(n) tiệm bánh</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-bakery')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-bakery')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-bakery">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-comedian">
+                <div class="word-content">
+                    <span class="word-text">Co-me-di-an</span> 
+                    <span class="word-pronunciation">/kəˈmiːdiən/</span>
+                    <span class="word-meaning">(n) nghệ sĩ hài</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-comedian')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-comedian')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-comedian">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-impossible">
+                <div class="word-content">
+                    <span class="word-text">Im-pos-si-ble</span> 
+                    <span class="word-pronunciation">/ɪmˈpɒsəbəl/</span>
+                    <span class="word-meaning">(adj) không thể, không có khả năng</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-impossible')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-impossible')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-impossible">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-selfish">
+                <div class="word-content">
+                    <span class="word-text">Sel-fish</span> 
+                    <span class="word-pronunciation">/ˈselfɪʃ/</span>
+                    <span class="word-meaning">(adj) ích kỉ</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-selfish')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-selfish')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-selfish">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-optimistic">
+                <div class="word-content">
+                    <span class="word-text">Op-ti-mis-tic</span> 
+                    <span class="word-pronunciation">/ˌɒptɪˈmɪstɪk/</span>
+                    <span class="word-meaning">(adj) lạc quan</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-optimistic')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-optimistic')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-optimistic">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-punish">
+                <div class="word-content">
+                    <span class="word-text">Pu-nish</span> 
+                    <span class="word-pronunciation">/ˈpʌnɪʃ/</span>
+                    <span class="word-meaning">(v) trừng phạt</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-punish')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-punish')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-punish">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+            <div class="word-item" data-id="word-media">
+                <div class="word-content">
+                    <span class="word-text">Me-di-a</span> 
+                    <span class="word-pronunciation">/ˈmiːdiə/</span>
+                    <span class="word-meaning">(n) truyền thông</span>
+                </div>
+                <div class="actions">
+                    <button class="ancient-button record-btn" onclick="startRecording('word-media')">Ghi Âm</button>
+                    <button class="ancient-button download-btn" onclick="downloadAudio('word-media')" disabled>Tải Về</button>
+                    <p class="transcribe-log" id="log_word-media">Chưa ghi âm...</p>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+
+    <div class="separator-wood"></div>
+
+    <div class="stone-tablet">
+        <h2>II. TRUYỀN THỤ CÂU THẦN CHÚ</h2>
+        
+        <div class="sentence-block" data-id="sentence-1">
+            <h4 class="sentence-title">**Câu 1:**</h4>
+            <p class="english-text">"The economic environment is important, and an intelligent comedian on television gave a compliment to the government about their new financial business policies."</p>
+            <p class="vietnamese-text">(Môi trường kinh tế rất quan trọng, và một nghệ sĩ hài thông minh trên ti-vi đã dành lời khen cho chính phủ về các chính sách kinh doanh tài chính mới của họ.)</p>
+            <div class="actions">
+                <button class="ancient-button record-btn" onclick="startRecording('sentence-1')">Ghi Âm Câu</button>
+                <button class="ancient-button download-btn" onclick="downloadAudio('sentence-1')" disabled>Tải Bản Ghi</button>
+                <p class="transcribe-log" id="log_sentence-1">Chưa ghi âm...</p>
+            </div>
+        </div>
+        
+        <div class="sentence-block" data-id="sentence-2">
+            <h4 class="sentence-title">**Câu 2:**</h4>
+            <p class="english-text">"It’s impossible for a selfish person to have an interesting conversation about violence or trouble in a restaurant; their behavior would demand that we punish them."</p>
+            <p class="vietnamese-text">(Không thể nào một người ích kỉ có được một cuộc hội thoại thú vị về bạo lực hay rắc rối trong nhà hàng; hành vi của họ sẽ yêu cầu chúng ta phải trừng phạt họ.)</p>
+            <div class="actions">
+                <button class="ancient-button record-btn" onclick="startRecording('sentence-2')">Ghi Âm Câu</button>
+                <button class="ancient-button download-btn" onclick="downloadAudio('sentence-2')" disabled>Tải Bản Ghi</button>
+                <p class="transcribe-log" id="log_sentence-2">Chưa ghi âm...</p>
+            </div>
+        </div>
+        
+        <div class="sentence-block" data-id="sentence-3">
+            <h4 class="sentence-title">**Câu 3:**</h4>
+            <p class="english-text">"An optimistic musician traveling to a new social hotel found that all the information on the computer and media was incorrect, like an out-of-date dictionary."</p>
+            <p class="vietnamese-text">(Một nhạc sĩ lạc quan đi du lịch đến một khách sạn xã hội mới đã phát hiện ra rằng tất cả thông tin trên máy tính và truyền thông đều không chính xác, giống như một cuốn từ điển lỗi thời.)</p>
+            <div class="actions">
+                <button class="ancient-button record-btn" onclick="startRecording('sentence-3')">Ghi Âm Câu</button>
+                <button class="ancient-button download-btn" onclick="downloadAudio('sentence-3')" disabled>Tải Bản Ghi</button>
+                <p class="transcribe-log" id="log_sentence-3">Chưa ghi âm...</p>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+<script>
+    // ******************************************************
+    // JAVASCRIPT LOGIC CHO GHI ÂM VÀ TRANSCRIPTION (Speech API)
+    // ******************************************************
+
+    const recordingStates = {}; 
+    let recognition;
+    let currentStream = null;
+
+    if ('webkitSpeechRecognition' in window) {
+        recognition = new webkitSpeechRecognition();
+        recognition.continuous = false;
+        recognition.lang = 'en-US'; 
+        recognition.interimResults = true;
+    } else {
+        console.error("Trình duyệt không hỗ trợ Web Speech API.");
+    }
+
+    async function startRecording(id) {
+        let state = recordingStates[id] || { chunks: [], recorder: null, blob: null, isRecording: false, stream: null };
+        const container = document.querySelector(`[data-id="${id}"]`);
+        const button = container.querySelector('.record-btn');
+        const downloadButton = container.querySelector('.download-btn');
+        const log = document.getElementById(`log_${id}`);
+
+        if (state.isRecording) {
+            // DỪNG GHI ÂM
+            state.recorder.stop();
+            if (recognition) recognition.stop();
+            state.isRecording = false;
+            button.textContent = 'Ghi Âm';
+            button.classList.remove('recording-active');
+            downloadButton.disabled = false;
+            log.textContent = 'Đang xử lý...';
+            
+            // Dừng stream track
+            if (state.stream) state.stream.getTracks().forEach(track => track.stop());
+            currentStream = null;
+
+        } else {
+            // BẮT ĐẦU GHI ÂM
+            if (!recognition) {
+                log.textContent = 'Lỗi: Speech API không khả dụng.';
+                return;
+            }
+            
+            try {
+                // Yêu cầu Micro
+                currentStream = await navigator.mediaDevices.getUserMedia({ audio: true });
+                state.stream = currentStream;
+                state.chunks = [];
+                state.recorder = new MediaRecorder(currentStream, { mimeType: 'audio/webm' });
+                
+                state.recorder.ondataavailable = event => {
+                    if (event.data.size > 0) state.chunks.push(event.data);
+                };
+
+                state.recorder.onstop = () => {
+                    state.blob = new Blob(state.chunks, { 'type': 'audio/webm' });
+                    recordingStates[id] = state; 
+                    log.textContent = 'Đã ghi âm. Bấm "Tải Về" để kiểm tra.';
+                };
+
+                // Xử lý Speech Recognition
+                recognition.onstart = () => {
+                    log.textContent = '🔴 Đang Ghi: Hãy nói...';
+                }
+
+                recognition.onresult = event => {
+                    let finalTranscript = '';
+                    let interimTranscript = '';
+                    for (let i = event.resultIndex; i < event.results.length; ++i) {
+                        if (event.results[i].isFinal) {
+                            finalTranscript += event.results[i][0].transcript;
+                        } else {
+                            interimTranscript += event.results[i][0].transcript;
+                        }
+                    }
+                    // Hiển thị Transcribe
+                    log.textContent = 'Bạn nói: ' + (finalTranscript || interimTranscript);
+                    
+                    if (event.results[event.results.length-1].isFinal) {
+                        // Tự động dừng ghi âm sau khi nhận dạng câu hoàn chỉnh
+                        if (state.recorder && state.recorder.state === 'recording') {
+                            state.recorder.stop(); 
+                            state.isRecording = false;
+                            button.textContent = 'Ghi Âm';
+                            button.classList.remove('recording-active');
+                            downloadButton.disabled = false;
+                        }
+                    }
+                };
+                
+                recognition.onerror = event => {
+                    log.textContent = 'Lỗi nhận dạng: ' + event.error + '. Vui lòng kiểm tra Micro.';
+                    console.error('Recognition Error:', event.error);
+                    if (state.recorder && state.recorder.state === 'recording') state.recorder.stop();
+                    state.isRecording = false;
+                    button.textContent = 'Ghi Âm';
+                    button.classList.remove('recording-active');
+                    downloadButton.disabled = true;
+                    if (state.stream) state.stream.getTracks().forEach(track => track.stop());
+                    currentStream = null;
+                };
+                
+                recognition.onend = () => {
+                    // Đảm bảo không gọi recognition.start nếu recorder vẫn đang chạy để tránh vòng lặp
+                };
+
+                state.recorder.start();
+                recognition.start();
+
+                state.isRecording = true;
+                button.textContent = 'Dừng Ghi';
+                button.classList.add('recording-active');
+                downloadButton.disabled = true;
+                recordingStates[id] = state;
+                
+            } catch (err) {
+                log.textContent = 'Lỗi: Không truy cập được Microphone. Kiểm tra quyền truy cập.';
+                console.error(err);
+                downloadButton.disabled = true;
+            }
+        }
+    }
+
+    function downloadAudio(id) {
+        const state = recordingStates[id];
+        if (!state || !state.blob) {
+            alert('Chưa có bản ghi âm để tải về.');
+            return;
+        }
+        
+        const a = document.createElement('a');
+        const url = URL.createObjectURL(state.blob);
+        a.href = url;
+        a.download = `${id}_${new Date().getTime()}.webm`;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+    }
+</script>
+
+</body>
+</html>
